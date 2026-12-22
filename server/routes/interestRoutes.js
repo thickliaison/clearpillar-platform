@@ -157,6 +157,20 @@ router.post('/application-form', upload.single('resume'), async (req, res) => {
   }
 })
 
+// "Invite others" in the bootcamp confirmation email: a mailto link with no
+// recipient, so the registrant picks who to invite. encodeURIComponent (not
+// URLSearchParams) so spaces become %20; some mail apps show "+" literally.
+const BOOTCAMP_REGISTER_URL = 'https://clearpillar.us/resources/bootcamp/register';
+const INVITE_SUBJECT = 'Join me at the ClearPillar College Bootcamp';
+const INVITE_BODY = [
+  'Hi,',
+  '',
+  "I just registered for ClearPillar's College Bootcamp for high school students and families, and thought you might be interested too.",
+  '',
+  `You can see the workshops and register here: ${BOOTCAMP_REGISTER_URL}`,
+].join('\n');
+const INVITE_MAILTO = `mailto:?subject=${encodeURIComponent(INVITE_SUBJECT)}&body=${encodeURIComponent(INVITE_BODY)}`;
+
 router.post('/bootcamp-register', async (req, res) => {
   const {
     firstName,
@@ -269,8 +283,8 @@ router.post('/bootcamp-register', async (req, res) => {
     html: `
     <html>
       <body>
-        <h3>Hi ${parentName},</h3>
-        <p>Thank you for registering ${firstName} ${lastName} for the ClearPillar Bootcamp!</p>
+        <h3>Hi ${escapeHtml(parentName)},</h3>
+        <p>Thank you for registering ${escapeHtml(firstName)} ${escapeHtml(lastName)} for the ClearPillar Bootcamp!</p>
         <p>We have received your registration and will follow up with additional program information and a short participant questionnaire.</p>
         ${workshopsParentHtml}
         <p><strong>To Attend In Person:</strong><br />
@@ -284,6 +298,9 @@ router.post('/bootcamp-register', async (req, res) => {
         <p><strong>Note:</strong> Sessions are not recorded, so please plan to attend live.</p>
         <p>If you have any questions, feel free to reply to this email.</p>
         <p>Questions? Let us know at <a href="mailto:support@clearpillar.us">support@clearpillar.us</a> or at 347-400-4166.</p>
+        <p>Know someone who'd benefit? Invite them to register:</p>
+        <p><a href="${escapeHtml(INVITE_MAILTO)}" style="display: inline-block; padding: 10px 24px; background-color: #FFE144; color: #0f062a; font-weight: bold; text-decoration: none; border-radius: 24px;">Invite others</a></p>
+        <p>Or share this link: <a href="${BOOTCAMP_REGISTER_URL}">${BOOTCAMP_REGISTER_URL}</a></p>
         <p>Best regards,</p>
         <p>ClearPillar Team</p>
         <p><img src="https://clearpillar.us/favicon.png" alt="Brand Logo" style="width: 50px; height: 50px;" /></p>
