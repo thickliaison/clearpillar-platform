@@ -132,7 +132,7 @@ describe('POST /api/bootcamp-register', () => {
 });
 
 describe('"Invite others" in the confirmation email', () => {
-  const REGISTER_URL = 'https://clearpillar.us/resources/bootcamp/register';
+  const WORKSHOPS_URL = 'https://clearpillar.us/resources/bootcamp';
 
   // The raw href attribute of the "Invite others" link, as written in the HTML.
   function rawInviteHref(html) {
@@ -166,9 +166,17 @@ describe('"Invite others" in the confirmation email', () => {
     expect(subject).toMatch(/Bootcamp/i);
   });
 
-  test('pre-fills a body containing the registration link', async () => {
+  test('pre-fills a body linking to the workshops page, not the registration form', async () => {
     const body = (await inviteMailto()).params.get('body');
-    expect(body).toContain(REGISTER_URL);
+    expect(body.match(/https?:\/\/\S+/g)).toEqual([WORKSHOPS_URL]);
+  });
+
+  test('offers the workshops page as the plain share link', async () => {
+    await register();
+    const match = confirmationMail().html.match(/Or share this link: <a href="([^"]*)">([^<]*)<\/a>/);
+    expect(match).not.toBeNull();
+    expect(match[1]).toBe(WORKSHOPS_URL);
+    expect(match[2]).toBe(WORKSHOPS_URL);
   });
 
   test('encodes spaces as %20, never + or a literal space', async () => {
