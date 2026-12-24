@@ -160,14 +160,14 @@ router.post('/application-form', upload.single('resume'), async (req, res) => {
 // "Invite others" in the bootcamp confirmation email: a mailto link with no
 // recipient, so the registrant picks who to invite. encodeURIComponent (not
 // URLSearchParams) so spaces become %20; some mail apps show "+" literally.
-const BOOTCAMP_REGISTER_URL = 'https://clearpillar.us/resources/bootcamp/register';
+const BOOTCAMP_URL = 'https://clearpillar.us/resources/bootcamp';
 const INVITE_SUBJECT = 'Join me at the ClearPillar College Bootcamp';
 const INVITE_BODY = [
   'Hi,',
   '',
   "I just registered for ClearPillar's College Bootcamp for high school students and families, and thought you might be interested too.",
   '',
-  `You can see the workshops and register here: ${BOOTCAMP_REGISTER_URL}`,
+  `You can see the workshops and register here: ${BOOTCAMP_URL}`,
 ].join('\n');
 const INVITE_MAILTO = `mailto:?subject=${encodeURIComponent(INVITE_SUBJECT)}&body=${encodeURIComponent(INVITE_BODY)}`;
 
@@ -300,7 +300,7 @@ router.post('/bootcamp-register', async (req, res) => {
         <p>Questions? Let us know at <a href="mailto:support@clearpillar.us">support@clearpillar.us</a> or at 347-400-4166.</p>
         <p>Know someone who'd benefit? Invite them to register:</p>
         <p><a href="${escapeHtml(INVITE_MAILTO)}" style="display: inline-block; padding: 10px 24px; background-color: #FFE144; color: #0f062a; font-weight: bold; text-decoration: none; border-radius: 24px;">Invite others</a></p>
-        <p>Or share this link: <a href="${BOOTCAMP_REGISTER_URL}">${BOOTCAMP_REGISTER_URL}</a></p>
+        <p>Or share this link: <a href="${BOOTCAMP_URL}">${BOOTCAMP_URL}</a></p>
         <p>Best regards,</p>
         <p>ClearPillar Team</p>
         <p><img src="https://clearpillar.us/favicon.png" alt="Brand Logo" style="width: 50px; height: 50px;" /></p>
