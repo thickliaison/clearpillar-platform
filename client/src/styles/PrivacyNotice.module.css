@@ -1,0 +1,38 @@
+.notice {
+  margin: 1.5rem 0;
+  padding: 1.25rem;
+  border-left: 4px solid #FFE144;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.08);
+  color: white;
+}
+
+.title {
+  text-align: left;
+  font-size: 1.25rem;
+  line-height: 1.4;
+  margin: 0 0 0.5rem;
+}
+
+.body {
+  font-size: 1.0625rem !important;
+  line-height: 1.65;
+  margin: 0 0 0.25rem;
+}
+
+.link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0.25rem 0;
+  color: #FFE144;
+  font-size: 1.0625rem;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.link:hover,
+.link:focus-visible {
+  color: white;
+}

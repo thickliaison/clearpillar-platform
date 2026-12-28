@@ -9,6 +9,7 @@ import ThickLiaison from '@thickliaison/ThickLiaison';
 import AboutUs from '@about/AboutUs';
 import CommunityImpact from '@about/CommunityImpact';
 import Privacy from '@about/Privacy';
+import PrivacyCommitment from '@about/PrivacyCommitment';
 import Roadmap from '@student-resources/Roadmap';
 import AdmissionStrategy from '@services/AdmissionStrategy';
 import EssayAssistance from '@services/EssayAssistance';
@@ -46,6 +47,7 @@ function App() {
         <Route path="/about-us" element={<AboutUs />} />
         <Route path="/community-impact" element={<CommunityImpact />} />
         <Route path="/privacy" element={<Privacy />} />
+        <Route path="/privacy-commitment" element={<PrivacyCommitment />} />
 
         <Route path="/services/admissions-strategy" element={<AdmissionStrategy />} />
         <Route path="/services/essay-assistance" element={<EssayAssistance />} />

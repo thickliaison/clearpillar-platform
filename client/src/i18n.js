@@ -21,6 +21,7 @@ const resources = {
     joinLiaison: require('locales/en/joinLiaison.json'),
     joinStrategist: require('locales/en/joinStrategist.json'),
     joinAdvisor: require('locales/en/joinAdvisor.json'),    
+    privacyCommitment: require('locales/en/privacyCommitment.json'),
   },
   zh: {
     home: require('locales/zh/home.json'),
@@ -41,6 +42,7 @@ const resources = {
     joinLiaison: require('locales/zh/joinLiaison.json'),
     joinStrategist: require('locales/zh/joinStrategist.json'),
     joinAdvisor: require('locales/zh/joinAdvisor.json'),
+    privacyCommitment: require('locales/zh/privacyCommitment.json'),
   },
 };
 
@@ -50,7 +52,7 @@ i18n
     resources,
     lng: "en",
     fallbackLng: 'en',
-    ns: ['home', 'navbar', 'footer', 'about', 'community', 'privacy', 'admission', 'essayAssistance', 'tuition', 'roadmap', 'essayBrainstorm', 'roadmap', 'workshop', 'bootcamp', 'bootcampRegister', 'business', 'joinLiaison', 'joinStrategist', 'joinAdvisor'], // list all namespaces (pages)
+    ns: ['home', 'navbar', 'footer', 'about', 'community', 'privacy', 'admission', 'essayAssistance', 'tuition', 'roadmap', 'essayBrainstorm', 'roadmap', 'workshop', 'bootcamp', 'bootcampRegister', 'business', 'joinLiaison', 'joinStrategist', 'joinAdvisor', 'privacyCommitment'], // list all namespaces (pages)
 
     interpolation: {
       escapeValue: false // react already safes from xss

@@ -1,0 +1,70 @@
+{
+  "link": "Our Privacy Commitment",
+  "tagline": "Your Education. Your Data. Your Privacy.",
+  "home": {
+    "points": [
+      "We collect only the information we need.",
+      "We NEVER sell your personal information.",
+      "We protect student confidentiality."
+    ]
+  },
+  "notice": {
+    "title": "Your Privacy Matters to Us",
+    "body": "We collect only the personal information necessary to provide our educational services. We do not sell, rent, or commercially license your personal information.",
+    "link": "Read Our Privacy Commitment"
+  },
+  "page": {
+    "title": "Our Privacy Commitment",
+    "intro": "At ClearPillar, we believe that receiving quality educational support should never come at the expense of your personal privacy.",
+    "sections": [
+      {
+        "heading": "We Collect Only What We Need",
+        "paragraphs": [
+          "We are committed to collecting only the personal information reasonably necessary to provide our tutoring, academic support, and college advisory services.",
+          "We do not request or retain unnecessary sensitive personal information, such as Social Security numbers, government-issued identification numbers, or financial account credentials, as part of our ordinary educational services."
+        ]
+      },
+      {
+        "heading": "Privacy by Design",
+        "paragraphs": [
+          "Our approach to privacy begins before information is collected. By minimizing the amount of personal information we maintain, we aim to reduce the potential harm to students and their families in the event of a cybersecurity incident."
+        ]
+      },
+      {
+        "heading": "We Never Sell Your Personal Information",
+        "paragraphs": [
+          "<strong>We do not sell, rent, or commercially license your personal information.</strong>",
+          "We do not use students' personal information for third-party targeted advertising. When information must be shared with authorized service providers to deliver our services, we take reasonable steps to ensure that it is appropriately protected and used for its authorized purpose."
+        ]
+      },
+      {
+        "heading": "Protecting Children and Families",
+        "paragraphs": [
+          "We recognize our responsibility to protect the privacy of children and minors. We are committed to age-appropriate privacy practices and obtaining appropriate parental or guardian consent where required."
+        ]
+      },
+      {
+        "heading": "Protecting Your Financial Information",
+        "paragraphs": [
+          "When providing financial aid advisory services, we ask families to permanently redact unnecessary sensitive personal information from their supporting documents before submission.",
+          "Our objective is to understand your financial circumstances without unnecessarily collecting information that could compromise your identity or financial security."
+        ]
+      },
+      {
+        "heading": "Responsible Data Retention and Security",
+        "paragraphs": [
+          "We are committed to maintaining appropriate security safeguards, restricting access to personal information, and retaining information only for as long as reasonably necessary to fulfill its intended purpose or applicable legal obligations."
+        ]
+      },
+      {
+        "heading": "Our Promise to You",
+        "paragraphs": [
+          "Our business is built on providing educational services, developing students' potential, and earning the trust of the families we serve — not commercializing their personal information."
+        ]
+      }
+    ],
+    "signature": "ClearPillar",
+    "date": "Date: January 1, 2027",
+    "policy-link": "Read our full Privacy Policy"
+  }
+}

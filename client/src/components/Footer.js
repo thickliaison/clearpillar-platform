@@ -1,9 +1,10 @@
 import qrCH from 'images/qr_ch.JPG';
 import qrEng from 'images/qr_eng.JPG';
+import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 
 export default function Footer() {
-  const { i18n, t } = useTranslation('footer');
+  const { i18n, t } = useTranslation(['footer', 'privacyCommitment']);
   const showQR = () => {
     if (i18n.language === "en") {
       return (
@@ -36,6 +37,7 @@ export default function Footer() {
               <li><a href="/about-us">{t('about')}</a></li>
               <li><a href="/services/admissions-strategy">{t('services')}</a></li>
               <li><a href="/opportunities/business-model">{t('join-the-team')}</a></li>
+              <li><Link to="/privacy-commitment">{t('privacyCommitment:link')}</Link></li>
             </ul>
           </div>
           <div className="col-md-4">

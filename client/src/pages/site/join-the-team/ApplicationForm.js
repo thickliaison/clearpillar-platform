@@ -3,6 +3,7 @@ import { useNavigate } from 'react-router-dom';
 import { Snackbar, Alert } from '@mui/material';
 import validator from 'validator';
 import axios from 'axios';
+import PrivacyNotice from 'components/PrivacyNotice';
 
 export default function ApplicationForm() {
     const [formData, setFormData] = useState({
@@ -199,6 +200,7 @@ export default function ApplicationForm() {
 
             <h2>Application Form to Join ClearPillar</h2>
             {errorMessage && <div className="alert alert-danger">{errorMessage}</div>}
+            <PrivacyNotice />
 
             <form onSubmit={handleSubmit}>
                 <div className="form-group mt-4 mb-4">
