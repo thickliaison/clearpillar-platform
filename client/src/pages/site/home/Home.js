@@ -19,7 +19,7 @@ export default function Home() {
     });
   };
 
-  const { t } = useTranslation('home'); // specified namespace
+  const { t } = useTranslation(['home', 'privacyCommitment']); // specified namespace
 
   return (
     <div className="fullscreen-div">
@@ -49,7 +49,7 @@ export default function Home() {
 
         {/* Step 1, 2, 3 */}
         <div className="container text-center py-5">
-          <div className="row g-5">
+          <div className="row gy-5 gx-3 gx-md-5">
             <div className="col position-relative">
               <h2 className="pb-2">01</h2>
               <p>{t('step1')}</p>
@@ -144,6 +144,18 @@ export default function Home() {
       <section className={`${styles.join} py-5`}>
         <div className={`${styles.container} container mb-5`}>
           <Link to="/student-interest-form" className={`${styles.btn} btn mt-4`}>{t('button')}</Link>
+        </div>
+      </section>
+
+      <section className={styles.privacy} data-privacy-home>
+        <div className="container">
+          <h2>{t('privacyCommitment:tagline')}</h2>
+          <ul>
+            {t('privacyCommitment:home.points', { returnObjects: true }).map((point) => (
+              <li key={point}>{point}</li>
+            ))}
+          </ul>
+          <Link to="/privacy-commitment" className={styles.privacyLink}>{t('privacyCommitment:link')}</Link>
         </div>
       </section>
     </div>

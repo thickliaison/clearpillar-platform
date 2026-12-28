@@ -5,6 +5,7 @@ import { Snackbar, Alert } from "@mui/material";
 import validator from "validator";
 import axios from "axios";
 import styles from "styles/BootcampRegister.module.css";
+import PrivacyNotice from "components/PrivacyNotice";
 import { fetchWorkshops, formatWorkshopTime } from "utils/bootcampSheetData";
 
 // Raised from 3 to 5 per attendee feedback asking to see/select more topics.
@@ -248,6 +249,8 @@ export default function BootcampRegister() {
         >
           <Alert sx={{ width: "100%" }}>{t("submitting")}</Alert>
         </Snackbar>
+
+        <PrivacyNotice />
 
         <form onSubmit={handleSubmit} className={styles.form}>
           <h2>{t("student-section")}</h2>

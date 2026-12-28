@@ -3,6 +3,7 @@ import { useNavigate } from 'react-router-dom';
 import { Snackbar, Alert } from '@mui/material';
 import validator from 'validator';
 import axios from 'axios';
+import PrivacyNotice from 'components/PrivacyNotice';
 
 export default function InterestForm() {
   const [formData, setFormData] = useState({
@@ -157,6 +158,7 @@ export default function InterestForm() {
       </Snackbar>
       <h2>Student Interest Form</h2>
       {errorMessage && <div className="alert alert-danger">{errorMessage}</div>}
+      <PrivacyNotice />
       <form onSubmit={handleSubmit}>
         <div className="form-group mt-4 mb-4">
           <label htmlFor="fullname">Full Name<span style={{color:'red'}}>*</span></label>

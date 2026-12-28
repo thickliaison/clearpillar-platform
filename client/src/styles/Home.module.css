@@ -47,8 +47,8 @@
   font-family: "Bebas Neue", sans-serif;
   font-weight: 100 !important;
   font-style: normal;
-  font-size: 120px !important;
-  line-height: 150px;
+  font-size: clamp(56px, 18vw, 120px) !important;
+  line-height: 1.25;
 }
 
 .btn {
@@ -269,4 +269,64 @@
   right: 0;
   width: 2px;
   background-color: #ccc; 
+}
+.privacy {
+  background-color: #0F062A;
+  color: white;
+  padding: 3rem 1.25rem 4rem;
+  border-top: 1px solid rgba(255, 225, 68, 0.4);
+  text-align: center;
+}
+
+.privacy h2 {
+  font-size: 1.75rem;
+  line-height: 1.35;
+  word-break: keep-all;
+  margin-bottom: 1.25rem;
+}
+
+.privacy ul {
+  display: table;
+  text-align: left;
+  padding-left: 1.25rem;
+  margin: 0 auto 1.5rem;
+}
+
+.privacy li {
+  font-size: 1.125rem;
+  line-height: 1.7;
+  margin-bottom: 0.5rem;
+}
+
+.privacy li::marker {
+  color: #FFE144;
+}
+
+.privacyLink {
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
+  padding: 0.5rem 1.25rem;
+  border: 2px solid #FFE144;
+  border-radius: 10px;
+  color: #FFE144;
+  font-size: 1.125rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.privacyLink:hover,
+.privacyLink:focus-visible {
+  background: #FFE144;
+  color: #0F062A;
+}
+
+@media (min-width: 768px) {
+  .privacy h2 {
+    font-size: 2.25rem;
+  }
+
+  .privacy li {
+    font-size: 1.25rem;
+  }
 }
